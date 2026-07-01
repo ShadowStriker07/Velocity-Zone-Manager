@@ -33,4 +33,8 @@ def create_app():
     def home():
         return {"message": "Velocity Zone Manager Backend Running 🚀"}
 
+    # with app.app_context():
+    #     from app.seed import seed_database
+    #     seed_database()
+
     return app
